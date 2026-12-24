@@ -13,6 +13,12 @@ I'm a computer vision and machine learning engineer and a PhD candidate in Compu
 ### Research
 16 peer-reviewed papers, 7 as first author. Full list on [Google Scholar](https://scholar.google.com/citations?user=4cHOHQYAAAAJ).
 
+### Awards
+- Outstanding Doctoral Graduate Research Assistant, Department of Computer Science, NC A&T, 2025–2026
+- 1st Place, PhD category, Dr. Bala Ram Graduate Research Poster Competition, NC A&T, 2026
+- Outstanding Thesis Award, NC A&T, 2025
+- Best Paper Award, ISBRA 2024
+
 ### Tools I work with
 Python, PyTorch, YOLO, ONNX Runtime, OpenVINO, TensorRT, FastAPI, React, PostgreSQL
 
